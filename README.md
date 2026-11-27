@@ -1,4 +1,4 @@
-# CIBR · Laboratorio CTI con modelos de lenguaje locales
+# CIBR · CTI con modelos de lenguaje locales
 
 Extracción de indicadores de compromiso (IOCs), atribución de botnets y mapeo a MITRE ATT&CK a partir de reportes de amenazas, comparando **expresiones regulares, aprendizaje automático clásico y LLMs que corren en tu propia máquina** (Ollama).
 
