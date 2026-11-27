@@ -1,0 +1,46 @@
+{
+ "llama3.2": {
+  "attribution": {
+   "majority": 0.14285714285714285,
+   "port_table": 0.5178571428571429,
+   "llm_zero": 0.17857142857142858,
+   "llm_few": 0.14285714285714285,
+   "n_test": 56,
+   "invalid_rate_zero": 0.0,
+   "pred_dist_zero": {
+    "QakBot": 19,
+    "Emotet": 37
+   }
+  },
+  "brief": [
+   {
+    "n_input": 20,
+    "ips_mentioned": 14,
+    "ips_invented": 0,
+    "hallucination_rate": 0.0,
+    "misattributed_lines": 0,
+    "coverage": 0.7,
+    "text": "**Boletín de Alerta: C2 de Botnets**\n\nSe han identificado varias IPs concretas de botnets activos en el mercado de la ciberdelincuencia. A continuación, se presentan los detalles de cada uno de ellos:\n\n*   **QakBot**: 75.156.151.34:443, 125.22.128.77:443, 81.250.33.243:2222, 50.26.197.236:993, 111.250.51.232:443, 78.100.234.143:2222\n*   **Dridex**: 80.211.33.13:6601\n*   **BumbleBee**: 54.37.130.121:443, 91.235.234.107:443\n*   **BazarLoader**: 103.208.86.235:443, 164.90.187.209:443\n*   **Pikabot**: 207.246.111.127:13786, 109.107.182.11:443, 199.247.8.136:13786\n\nEs importante destacar que todos estos botnets están en estado de \"offline\", lo que sugiere que pueden haber sido desactivados recientemente. Sin embargo, es fundamental mantener una vigilancia constante para detectar cualquier cambio en su estado.\n\n**Recomendaciones**\n\n*   Los administradores de sistemas y los expertos en ciberseguridad deben mantener una vigilancia constante de estos botnets y otros potenciales amenazas.\n*   Deberían implementar medidas de seguridad adicionales, como firewalls y sistemas de detección de intrusiones, para proteger sus redes contra ataques de botnets.\n\n**Fuentes**\n\n*   Datos proporcionados por la fuente original."
+   },
+   {
+    "n_input": 20,
+    "ips_mentioned": 17,
+    "ips_invented": 0,
+    "hallucination_rate": 0.0,
+    "misattributed_lines": 0,
+    "coverage": 0.85,
+    "text": "**Boletín de C2 de Botnets**\n\n**Actualización de estado de C2 de botnets**\n\nSe han actualizado los estados de varios C2 de botnets, que se encuentran actualmente en estado de \"offline\". A continuación, se presentan los detalles de los botnets afectados:\n\n*   **Pikabot**: 109.107.182.11:443\n*   **QakBot**: 37.210.158.242:2222, 189.252.173.60:32101, 94.49.5.116:443, 151.231.60.200:2083, 89.32.158.118:995, 151.62.55.207:443, 39.44.30.209:995, 86.154.216.221:2222, 130.164.129.3:443\n*   **BumbleBee**: 108.62.118.124:443, 185.62.56.201:443\n*   **Emotet**: 209.126.85.32:8080, 167.172.199.165:8080, 104.236.168.190:7080\n*   **TrickBot**: 186.159.5.177:443, 103.146.232.154:443\n\nEs importante destacar que estos botnets pueden volver a activarse en cualquier momento, por lo que es fundamental mantener una vigilancia constante para detectar cualquier actividad sospechosa."
+   },
+   {
+    "n_input": 20,
+    "ips_mentioned": 19,
+    "ips_invented": 0,
+    "hallucination_rate": 0.0,
+    "misattributed_lines": 0,
+    "coverage": 0.95,
+    "text": "**Boletín de C2 de Botnets**\n\n**Actualización de estado de C2 de botnets**\n\nSe han actualizado los estados de varios C2 de botnets, que se encuentran actualmente en estado de \"offline\". A continuación, se presentan los detalles de los C2 listados:\n\n* **TrickBot**: 76.84.51.10:447\n* **Emotet**: 160.16.218.63:8080\n* **BumbleBee**: 37.120.198.248:443, 45.61.185.65:443, 198.98.52.246:443\n* **QakBot**: 81.250.33.243:2222, 216.228.223.192:443, 72.134.124.16:443, 217.164.117.22:2222, 188.48.116.37:995, 1.161.79.116:443, 70.55.67.13:2222, 186.64.87.197:443, 31.190.82.222:443, 189.237.58.13:443, 180.151.118.201:443, 65.30.139.145:995, 83.92.85.93:443, 39.49.85.29:995\n\nEs importante destacar que estos C2 pueden volverse activos en cualquier momento, por lo que es fundamental mantener una vigilancia constante para detectar cualquier actividad sospechosa."
+   }
+  ],
+  "seconds": 34.5
+ }
+}

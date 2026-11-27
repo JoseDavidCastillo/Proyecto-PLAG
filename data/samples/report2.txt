@@ -1,0 +1,5 @@
+Ransomware "CryptoLlama" (sintético). Acceso inicial mediante la explotación de CVE-2024-3400 en
+un firewall expuesto. Luego el grupo usó RDP con credenciales válidas para movimiento lateral
+(T1021.001) y borró las shadow copies (T1490). Exfiltración hacia 45.9.148.108 y 91.215.85.17.
+MD5 del cifrador: d41d8cd98f00b204e9800998ecf8427e. Dominio de la nota de rescate:
+llama-decrypt[.]top. Impacto crítico.

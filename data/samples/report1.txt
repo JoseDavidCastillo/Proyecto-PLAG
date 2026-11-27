@@ -1,0 +1,6 @@
+Campaña de phishing "InvoiceStorm" (sintético). Los atacantes enviaron correos con adjuntos ISO
+(T1566.001). El señuelo descargaba un loader desde hxxp://cdn-update[.]xyz/load.bin y contactaba el
+C2 en 185.220.101.45 y evil-login-portal[.]com. SHA256 del loader:
+e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+El actor, conocido como TA-Storm, abusó de CVE-2023-23397 para robo de credenciales NTLM y
+usó PowerShell (T1059.001) para persistencia. Severidad alta.

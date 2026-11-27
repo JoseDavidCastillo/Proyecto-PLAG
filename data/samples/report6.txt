@@ -1,0 +1,5 @@
+Infostealer "PixelSnatch" (sintético). Distribuido vía anuncios maliciosos que redirigen a
+pixel-tools[.]co. El malware roba cookies del navegador (T1539) y las envía a 100.24.18.9 y
+api.pixel-tools[.]co. Muestra MD5 5d41402abc4b2a76b9719d911017c592 y SHA256
+9f86d081884c7d659a2feaa0c55ad015a3bf4f1b2b0b822cd15d6c15b0f00a08. No se observaron CVEs.
+Severidad media.

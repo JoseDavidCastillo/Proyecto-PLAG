@@ -1,0 +1,19 @@
+{
+ "llama3.2": {
+  "n_test": 100,
+  "tactic": {
+   "majority": 0.26,
+   "tfidf_svm": 0.83,
+   "llm_zero": 0.16,
+   "llm_few": 0.41
+  },
+  "technique_parent": {
+   "majority": 0.04,
+   "tfidf_svm": 0.76,
+   "llm_zero": 0.02
+  },
+  "technique_exact_llm": 0.0,
+  "invalid_rate": 0.0,
+  "seconds": 61.5
+ }
+}

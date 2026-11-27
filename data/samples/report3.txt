@@ -1,0 +1,3 @@
+Boletín informativo (sintético): sin indicadores. Se recomienda a las organizaciones habilitar MFA,
+mantener inventario de activos y capacitar al personal sobre ingeniería social.
+La versión 10.0.1 del software no está afectada. Contacto: soporte interno.

@@ -1,0 +1,4 @@
+Aviso de vulnerabilidad (sintético): CVE-2024-21887 y CVE-2023-46805 afectan a un gateway VPN y
+se encadenan para ejecución remota. Explotación activa observada desde 45.61.136.12 con inyección
+de comandos (T1190). Aplicar el parche del proveedor; no hay hashes ni dominios publicados.
+Severidad crítica.

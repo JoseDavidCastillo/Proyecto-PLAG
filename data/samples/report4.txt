@@ -1,0 +1,4 @@
+Botnet "MiraiLite" (sintético). Escaneo de telnet desde 203.0.113.77 y 198.51.100.23. Descarga de
+payload en http://bad-dropper.ru/bins/mirai.arm y hxxps://files.bad-dropper[.]ru/x.sh.
+SHA1: da39a3ee5e6b4b0d3255bfef95601890afd80709. Explota CVE-2017-17215 (routers Huawei).
+Técnicas: T1110 (fuerza bruta) y T1498 (denegación de servicio de red). Severidad media.

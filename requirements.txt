@@ -1,0 +1,9 @@
+openai>=1.30
+pydantic>=2.5
+pandas
+matplotlib
+pytest
+scikit-learn
+markdown
+python-docx
+python-pptx

@@ -1,0 +1,129 @@
+{
+ "report1.txt": {
+  "ips": [
+   "185.220.101.45"
+  ],
+  "domains": [
+   "cdn-update.xyz",
+   "evil-login-portal.com"
+  ],
+  "urls": [
+   "http://cdn-update.xyz/load.bin"
+  ],
+  "hashes": [
+   "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  ],
+  "cves": [
+   "CVE-2023-23397"
+  ],
+  "mitre_techniques": [
+   "T1566.001",
+   "T1059.001"
+  ]
+ },
+ "report2.txt": {
+  "ips": [
+   "45.9.148.108",
+   "91.215.85.17"
+  ],
+  "domains": [
+   "llama-decrypt.top"
+  ],
+  "urls": [],
+  "hashes": [
+   "d41d8cd98f00b204e9800998ecf8427e"
+  ],
+  "cves": [
+   "CVE-2024-3400"
+  ],
+  "mitre_techniques": [
+   "T1021.001",
+   "T1490"
+  ]
+ },
+ "report3.txt": {
+  "ips": [],
+  "domains": [],
+  "urls": [],
+  "hashes": [],
+  "cves": [],
+  "mitre_techniques": []
+ },
+ "report4.txt": {
+  "ips": [
+   "203.0.113.77",
+   "198.51.100.23"
+  ],
+  "domains": [
+   "bad-dropper.ru",
+   "files.bad-dropper.ru"
+  ],
+  "urls": [
+   "http://bad-dropper.ru/bins/mirai.arm",
+   "https://files.bad-dropper.ru/x.sh"
+  ],
+  "hashes": [
+   "da39a3ee5e6b4b0d3255bfef95601890afd80709"
+  ],
+  "cves": [
+   "CVE-2017-17215"
+  ],
+  "mitre_techniques": [
+   "T1110",
+   "T1498"
+  ]
+ },
+ "report5.txt": {
+  "ips": [
+   "192.0.2.44"
+  ],
+  "domains": [
+   "docs-share.info"
+  ],
+  "urls": [
+   "https://docs-share.info/review"
+  ],
+  "hashes": [
+   "2c26b46b68ffc68ff99b453c1d30413413422d706483bfa0f98a5e886266e7ae"
+  ],
+  "cves": [
+   "CVE-2021-44228"
+  ],
+  "mitre_techniques": [
+   "T1003.001"
+  ]
+ },
+ "report6.txt": {
+  "ips": [
+   "100.24.18.9"
+  ],
+  "domains": [
+   "pixel-tools.co",
+   "api.pixel-tools.co"
+  ],
+  "urls": [],
+  "hashes": [
+   "5d41402abc4b2a76b9719d911017c592",
+   "9f86d081884c7d659a2feaa0c55ad015a3bf4f1b2b0b822cd15d6c15b0f00a08"
+  ],
+  "cves": [],
+  "mitre_techniques": [
+   "T1539"
+  ]
+ },
+ "report7.txt": {
+  "ips": [
+   "45.61.136.12"
+  ],
+  "domains": [],
+  "urls": [],
+  "hashes": [],
+  "cves": [
+   "CVE-2024-21887",
+   "CVE-2023-46805"
+  ],
+  "mitre_techniques": [
+   "T1190"
+  ]
+ }
+}
